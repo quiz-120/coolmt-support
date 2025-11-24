@@ -1,0 +1,7 @@
+body {
+    background-image: url('https://support-coolmt.edgeone.app/IMG_3438.jpeg'); /* Replace with your image path */
+    background-size: cover; /* Ensures the image covers the entire background */
+    background-repeat: no-repeat; /* Prevents the image from repeating */
+    background-attachment: fixed; /* Keeps the background image fixed when scrolling */
+    background-color: #cccccc; /* Fallback color in case the image doesn't load */
+}
